@@ -1,53 +1,16 @@
-# Frontend AI Capstone
+# React + Vite
 
-## Overview
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-This repository contains my capstone project for the AI Fluency track. It serves as the foundation for practicing AI-assisted frontend development using modern tools and workflows.
+Currently, two official plugins are available:
 
-## Goals
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-- Learn effective AI-assisted software development.
-- Build high-quality frontend applications.
-- Follow professional Git workflows.
-- Practice prompt engineering for software development.
-- Document development decisions.
+## React Compiler
 
-## Planned Tech Stack
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-### Frontend
-- React
-- JavaScript (ES6+)
-- Tailwind CSS
-- Vite
+## Expanding the ESLint configuration
 
-### Backend
-- Node.js
-- Express
-
-### Database
-- PostgreSQL
-- MongoDB
-
-### AI Tools
-- Cursor AI
-- Claude
-- ChatGPT
-
-### Version Control
-- Git
-- GitHub
-
-## Development Workflow
-
-This repository follows:
-
-- Conventional Commits
-- Component-based architecture
-- AI-assisted development
-- Code reviews before merging
-
-## Repository Status
-
-🚧 Initial project setup.
-
-Additional project features and documentation will be added throughout the AI Fluency track.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
